@@ -1,0 +1,53 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Nyx_GUI", "Nyx_GUI.vcxproj", "{634E277F-5156-40E3-A902-55569A5BCC52}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		imconfig.h = imconfig.h
+		imgui.cpp = imgui.cpp
+		imgui.h = imgui.h
+		imgui_demo.cpp = imgui_demo.cpp
+		imgui_draw.cpp = imgui_draw.cpp
+		imgui_impl_dx11.cpp = imgui_impl_dx11.cpp
+		imgui_impl_dx11.h = imgui_impl_dx11.h
+		imgui_impl_dx12.cpp = imgui_impl_dx12.cpp
+		imgui_impl_dx12.h = imgui_impl_dx12.h
+		imgui_impl_win32.cpp = imgui_impl_win32.cpp
+		imgui_impl_win32.h = imgui_impl_win32.h
+		imgui_internal.h = imgui_internal.h
+		imgui_tables.cpp = imgui_tables.cpp
+		imgui_widgets.cpp = imgui_widgets.cpp
+		imstb_rectpack.h = imstb_rectpack.h
+		imstb_textedit.h = imstb_textedit.h
+		imstb_truetype.h = imstb_truetype.h
+		playlist.csv = playlist.csv
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{634E277F-5156-40E3-A902-55569A5BCC52}.Debug|x64.ActiveCfg = Debug|x64
+		{634E277F-5156-40E3-A902-55569A5BCC52}.Debug|x64.Build.0 = Debug|x64
+		{634E277F-5156-40E3-A902-55569A5BCC52}.Debug|x86.ActiveCfg = Debug|Win32
+		{634E277F-5156-40E3-A902-55569A5BCC52}.Debug|x86.Build.0 = Debug|Win32
+		{634E277F-5156-40E3-A902-55569A5BCC52}.Release|x64.ActiveCfg = Release|x64
+		{634E277F-5156-40E3-A902-55569A5BCC52}.Release|x64.Build.0 = Release|x64
+		{634E277F-5156-40E3-A902-55569A5BCC52}.Release|x86.ActiveCfg = Release|Win32
+		{634E277F-5156-40E3-A902-55569A5BCC52}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {146D930B-0969-43D3-A73F-BDC8F3C9895D}
+	EndGlobalSection
+EndGlobal
